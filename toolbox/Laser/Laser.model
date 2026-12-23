@@ -1,0 +1,143 @@
+{
+  "Version": "2.0.29",
+  "FileType": 1,
+  "Objects": [
+    {
+      "Name": "Laser",
+      "ClassName": "Model",
+      "ID": "bb0589ac-8353-4e92-8768-6923412f8df7",
+      "Properties": {
+        "LocalPosition": [
+          36.25,
+          4.57,
+          -120.31
+        ],
+        "LocalRotation": [
+          0,
+          -0,
+          -0
+        ],
+        "LocalSize": [
+          1,
+          1,
+          1
+        ],
+        "Tags": []
+      },
+      "Children": [
+        {
+          "Name": "Laser",
+          "ClassName": "Part",
+          "ID": "7f9b6c6e-b85a-4930-a018-7a3a1035cde2",
+          "Properties": {
+            "Color": "fa3030e0",
+            "Material": 11,
+            "Shape": 2,
+            "AngularDrag": 0.05,
+            "AngularVelocity": [
+              0,
+              -0,
+              -0
+            ],
+            "Velocity": [
+              -0,
+              1,
+              0
+            ],
+            "Anchored": true,
+            "CanCollide": false,
+            "CollisionLayers": 1,
+            "CollisionMask": 1,
+            "RayPassthrough": 0,
+            "LocalPosition": [
+              0,
+              0,
+              0
+            ],
+            "LocalRotation": [
+              270,
+              -270,
+              -0
+            ],
+            "LocalSize": [
+              0.5,
+              6.5,
+              0.5
+            ],
+            "Tags": []
+          },
+          "Children": [
+            {
+              "Name": "OnTouch",
+              "ClassName": "ServerScript",
+              "ID": "a6ac0227-ee7e-495f-a001-287f769b43c5",
+              "Properties": {
+                "Compatibility": true,
+                "IsEnabled": true,
+                "LinkedScript": "9d250325-c272-4da2-a8db-68831153e6b2",
+                "Tags": []
+              },
+              "Children": [],
+              "LinkedModel": null,
+              "IsLinkedChild": true
+            },
+            {
+              "Name": "Sound",
+              "ClassName": "Sound",
+              "ID": "96d29d2d-6ae2-48fc-8a5b-8c6b18c562e7",
+              "Properties": {
+                "AttenuationMode": 0,
+                "Audio": "78742518-4e8c-454d-90f5-ed9940b6531c",
+                "Autoplay": false,
+                "Loop": false,
+                "LoopStart": 0,
+                "MaxDistance": 60,
+                "Pan": 0,
+                "Paused": false,
+                "Pitch": 1,
+                "PlayInWorld": false,
+                "Volume": 1,
+                "LocalPosition": [
+                  -1.5,
+                  -4.25,
+                  -18
+                ],
+                "LocalRotation": [
+                  0,
+                  -0,
+                  -0
+                ],
+                "LocalSize": [
+                  2,
+                  0.15384616,
+                  2
+                ],
+                "Tags": []
+              },
+              "Children": [],
+              "LinkedModel": null,
+              "IsLinkedChild": true
+            }
+          ],
+          "LinkedModel": null,
+          "IsLinkedChild": true
+        }
+      ],
+      "LinkedModel": "f56ab136-c304-4734-875b-03ddfb642ac1",
+      "IsLinkedChild": false
+    }
+  ],
+  "NonInstanceObjects": [
+    {
+      "Name": "PTAudioAsset5",
+      "ClassName": "PTAudioAsset",
+      "ID": "78742518-4e8c-454d-90f5-ed9940b6531c",
+      "Properties": {
+        "AudioID": 13613
+      },
+      "Children": [],
+      "LinkedModel": null,
+      "IsLinkedChild": false
+    }
+  ]
+}

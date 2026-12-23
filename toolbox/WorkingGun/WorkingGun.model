@@ -1,0 +1,405 @@
+{
+  "Version": "2.0.29",
+  "FileType": 1,
+  "Objects": [
+    {
+      "Name": "Model",
+      "ClassName": "Model",
+      "ID": "296107a0-4a61-438c-98d9-cf0ffaea1c74",
+      "Properties": {
+        "LocalPosition": [
+          0,
+          0,
+          0
+        ],
+        "LocalRotation": [
+          0,
+          -0,
+          -0
+        ],
+        "LocalSize": [
+          1,
+          1,
+          1
+        ],
+        "Tags": []
+      },
+      "Children": [
+        {
+          "Name": "Pistol",
+          "ClassName": "Tool",
+          "ID": "7859cf11-94e6-41e8-b470-cd8fd94128ce",
+          "Properties": {
+            "Droppable": true,
+            "AngularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "Velocity": [
+              0,
+              0,
+              0
+            ],
+            "Anchored": true,
+            "CanCollide": true,
+            "CollisionLayers": 1,
+            "CollisionMask": 3,
+            "RayPassthrough": 0,
+            "LocalPosition": [
+              0,
+              0,
+              0
+            ],
+            "LocalRotation": [
+              0,
+              -0,
+              -0
+            ],
+            "LocalSize": [
+              1,
+              1,
+              1
+            ],
+            "Tags": []
+          },
+          "Children": [
+            {
+              "Name": "Pistol",
+              "ClassName": "Mesh",
+              "ID": "653c3373-8c73-4c13-aa78-a9e7ee130a98",
+              "Properties": {
+                "Asset": "6eb34e2c-d731-47ed-83fa-f66124fa9ce9",
+                "CollisionType": 0,
+                "Color": "ffffffff",
+                "AngularVelocity": [
+                  0,
+                  -0,
+                  -0
+                ],
+                "Velocity": [
+                  -0,
+                  0,
+                  0
+                ],
+                "Anchored": true,
+                "CanCollide": true,
+                "CollisionLayers": 1,
+                "CollisionMask": 1,
+                "RayPassthrough": 0,
+                "LocalPosition": [
+                  0,
+                  0,
+                  0.5
+                ],
+                "LocalRotation": [
+                  0,
+                  -0,
+                  -0
+                ],
+                "LocalSize": [
+                  0.7,
+                  0.7,
+                  0.7
+                ],
+                "Tags": []
+              },
+              "Children": [
+                {
+                  "Name": "LocalScript",
+                  "ClassName": "ClientScript",
+                  "ID": "b4078696-5c88-46f5-a056-58dc9cf61934",
+                  "Properties": {
+                    "Compatibility": true,
+                    "IsEnabled": true,
+                    "LinkedScript": "acdeb603-b53e-4f43-a418-64d1cfe81309",
+                    "Tags": []
+                  },
+                  "Children": [],
+                  "LinkedModel": null,
+                  "IsLinkedChild": true
+                },
+                {
+                  "Name": "ServerScript",
+                  "ClassName": "ServerScript",
+                  "ID": "a0e8a836-f3e6-489b-935d-576c91a1c83d",
+                  "Properties": {
+                    "Compatibility": true,
+                    "IsEnabled": true,
+                    "LinkedScript": "e955b42d-c1a6-484d-8268-3c61b614f184",
+                    "Tags": []
+                  },
+                  "Children": [],
+                  "LinkedModel": null,
+                  "IsLinkedChild": true
+                },
+                {
+                  "Name": "Gunshot",
+                  "ClassName": "Sound",
+                  "ID": "82a32fea-4b7f-43d3-b3a6-5732774cf615",
+                  "Properties": {
+                    "AttenuationMode": 0,
+                    "Audio": "29488a35-33b3-4585-b38f-3e930488c462",
+                    "Autoplay": false,
+                    "Loop": false,
+                    "LoopStart": 0,
+                    "MaxDistance": 60,
+                    "Pan": 0,
+                    "Paused": false,
+                    "Pitch": 1,
+                    "PlayInWorld": false,
+                    "Volume": 1,
+                    "LocalPosition": [
+                      0,
+                      0,
+                      -1
+                    ],
+                    "LocalRotation": [
+                      0,
+                      -0,
+                      -0
+                    ],
+                    "LocalSize": [
+                      8,
+                      2,
+                      4
+                    ],
+                    "Tags": []
+                  },
+                  "Children": [],
+                  "LinkedModel": null,
+                  "IsLinkedChild": true
+                },
+                {
+                  "Name": "MuzzleFlash",
+                  "ClassName": "PointLight",
+                  "ID": "adbe3467-b40a-400a-a0bb-58ca807ff6be",
+                  "Properties": {
+                    "Range": 30.03,
+                    "Brightness": 0,
+                    "Color": "ffd800ff",
+                    "Enabled": true,
+                    "LightSize": 0,
+                    "Shadows": false,
+                    "Specular": 0.5,
+                    "LocalPosition": [
+                      0,
+                      0.6,
+                      1.6
+                    ],
+                    "LocalRotation": [
+                      0,
+                      -0,
+                      -0
+                    ],
+                    "LocalSize": [
+                      2,
+                      2,
+                      2
+                    ],
+                    "Tags": []
+                  },
+                  "Children": [],
+                  "LinkedModel": null,
+                  "IsLinkedChild": true
+                },
+                {
+                  "Name": "Reload",
+                  "ClassName": "Sound",
+                  "ID": "9b034012-4945-4a63-989e-5730c87c5d08",
+                  "Properties": {
+                    "AttenuationMode": 0,
+                    "Audio": "ae37332f-8ac4-436a-934d-b0e96cb4eb61",
+                    "Autoplay": false,
+                    "Loop": false,
+                    "LoopStart": 0,
+                    "MaxDistance": 60,
+                    "Pan": 0,
+                    "Paused": false,
+                    "Pitch": 1,
+                    "PlayInWorld": false,
+                    "Volume": 1,
+                    "LocalPosition": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "LocalRotation": [
+                      0,
+                      -0,
+                      -0
+                    ],
+                    "LocalSize": [
+                      8,
+                      2,
+                      4
+                    ],
+                    "Tags": []
+                  },
+                  "Children": [],
+                  "LinkedModel": null,
+                  "IsLinkedChild": true
+                },
+                {
+                  "Name": "DryFire",
+                  "ClassName": "Sound",
+                  "ID": "47ebad89-b0d8-475e-9457-365d59994e6e",
+                  "Properties": {
+                    "AttenuationMode": 0,
+                    "Audio": "a6f0eeb5-c856-43d9-a6a9-6c41a2454c74",
+                    "Autoplay": false,
+                    "Loop": false,
+                    "LoopStart": 0,
+                    "MaxDistance": 60,
+                    "Pan": 0,
+                    "Paused": false,
+                    "Pitch": 1,
+                    "PlayInWorld": false,
+                    "Volume": 1,
+                    "LocalPosition": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "LocalRotation": [
+                      0,
+                      -0,
+                      -0
+                    ],
+                    "LocalSize": [
+                      8,
+                      2,
+                      4
+                    ],
+                    "Tags": []
+                  },
+                  "Children": [],
+                  "LinkedModel": null,
+                  "IsLinkedChild": true
+                },
+                {
+                  "Name": "FireEvent",
+                  "ClassName": "NetworkEvent",
+                  "ID": "72793f2a-5f10-4684-9056-c9b4d7a97f07",
+                  "Properties": {
+                    "Tags": []
+                  },
+                  "Children": [],
+                  "LinkedModel": null,
+                  "IsLinkedChild": true
+                },
+                {
+                  "Name": "ReloadEvent",
+                  "ClassName": "NetworkEvent",
+                  "ID": "5540fea1-91e9-44db-94d1-2ee882d3c6c9",
+                  "Properties": {
+                    "Tags": []
+                  },
+                  "Children": [],
+                  "LinkedModel": null,
+                  "IsLinkedChild": true
+                },
+                {
+                  "Name": "Barrel",
+                  "ClassName": "Part",
+                  "ID": "00a7d521-5395-438c-beef-364cd3af421c",
+                  "Properties": {
+                    "CastShadows": false,
+                    "Color": "a3a2a500",
+                    "Material": 13,
+                    "AngularVelocity": [
+                      0,
+                      -0,
+                      -0
+                    ],
+                    "Velocity": [
+                      -0,
+                      0,
+                      0
+                    ],
+                    "Anchored": true,
+                    "CanCollide": false,
+                    "CollisionLayers": 1,
+                    "CollisionMask": 1,
+                    "RayPassthrough": 0,
+                    "LocalPosition": [
+                      0.028599998,
+                      0.5,
+                      1.2857
+                    ],
+                    "LocalRotation": [
+                      0,
+                      -0,
+                      -0
+                    ],
+                    "LocalSize": [
+                      0.1429,
+                      0.1429,
+                      0.1429
+                    ],
+                    "Tags": []
+                  },
+                  "Children": [],
+                  "LinkedModel": null,
+                  "IsLinkedChild": true
+                }
+              ],
+              "LinkedModel": null,
+              "IsLinkedChild": true
+            }
+          ],
+          "LinkedModel": null,
+          "IsLinkedChild": true
+        }
+      ],
+      "LinkedModel": "30745141-00ea-4161-9571-97844f6f8cac",
+      "IsLinkedChild": false
+    }
+  ],
+  "NonInstanceObjects": [
+    {
+      "Name": "PTMeshAsset4",
+      "ClassName": "PTMeshAsset",
+      "ID": "6eb34e2c-d731-47ed-83fa-f66124fa9ce9",
+      "Properties": {
+        "AssetID": 34119
+      },
+      "Children": [],
+      "LinkedModel": null,
+      "IsLinkedChild": false
+    },
+    {
+      "Name": "PTAudioAsset9",
+      "ClassName": "PTAudioAsset",
+      "ID": "29488a35-33b3-4585-b38f-3e930488c462",
+      "Properties": {
+        "AudioID": 13628
+      },
+      "Children": [],
+      "LinkedModel": null,
+      "IsLinkedChild": false
+    },
+    {
+      "Name": "PTAudioAsset10",
+      "ClassName": "PTAudioAsset",
+      "ID": "ae37332f-8ac4-436a-934d-b0e96cb4eb61",
+      "Properties": {
+        "AudioID": 13626
+      },
+      "Children": [],
+      "LinkedModel": null,
+      "IsLinkedChild": false
+    },
+    {
+      "Name": "PTAudioAsset11",
+      "ClassName": "PTAudioAsset",
+      "ID": "a6f0eeb5-c856-43d9-a6a9-6c41a2454c74",
+      "Properties": {
+        "AudioID": 49253
+      },
+      "Children": [],
+      "LinkedModel": null,
+      "IsLinkedChild": false
+    }
+  ]
+}
